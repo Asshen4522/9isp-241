@@ -1,2 +1,7 @@
-console.log("Спи");
+
+console.log("Не спи, замёрзнешь");
 alert("Ку")
+
+
+
+
